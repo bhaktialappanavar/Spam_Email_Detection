@@ -31,7 +31,9 @@ data/models/
 
 # Trained models and generated artifacts
 models/*.pkl
+!models/email_spam_model_v2.pkl
 outputs/
+
 
 # Python build artifacts
 build/

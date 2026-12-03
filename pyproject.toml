@@ -1,0 +1,23 @@
+[project]
+name = "spam-e-mail-classification"
+version = "0.1.0"
+description = "A machine learning application for detecting spam emails using TF-IDF and Logistic Regression."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "pandas>=2.3.3",
+    "python-multipart>=0.0.21",
+    "scikit-learn>=1.6.1,<1.7",
+    "streamlit>=1.52.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9.2,<10",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+norecursedirs = ["manual"]

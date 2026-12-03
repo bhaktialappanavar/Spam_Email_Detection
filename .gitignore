@@ -52,3 +52,11 @@ frontend/build/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Historical SMS classification experiment
+notebooks/Spam Email Detection.ipynb

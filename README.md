@@ -54,7 +54,7 @@ Spam_Email_Detection/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/bhaktialappanavar/Spam_Email_Detection
 cd Spam_Email_Detection
 ```
 
